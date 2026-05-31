@@ -1,0 +1,66 @@
+:root {
+  font-family: Inter, system-ui, Arial, sans-serif;
+  color: #162033;
+  background: #eef3f8;
+}
+
+body { margin: 0; }
+button, input, textarea, select { font: inherit; }
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 14px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+button:hover { opacity: .9; }
+button.active { background: #0f172a; }
+button.danger { background: #dc2626; }
+.link-button { background: transparent; color: #2563eb; padding-left: 0; }
+.auth-page { min-height: 100vh; display: grid; place-items: center; }
+.auth-card { width: min(440px, 92vw); }
+.app-shell { min-height: 100vh; }
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 28px;
+  background: white;
+  box-shadow: 0 3px 18px rgba(15, 23, 42, .08);
+}
+.topbar h1 { margin: 0; }
+.topbar p { margin: 4px 0 0; }
+nav, .tabs, .actions, .inline-form { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.content { width: min(1100px, 94vw); margin: 28px auto; }
+.panel, .card, .thread-card {
+  background: white;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 8px 30px rgba(15, 23, 42, .08);
+  margin-bottom: 18px;
+}
+.form { display: flex; flex-direction: column; gap: 10px; }
+.form.compact { margin-top: 12px; }
+input, textarea, select {
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: white;
+}
+textarea { min-height: 90px; resize: vertical; }
+.new-message { margin: 16px 0; }
+.muted { color: #64748b; }
+.error { color: #b91c1c; background: #fee2e2; padding: 10px; border-radius: 10px; }
+.success { color: #166534; background: #dcfce7; padding: 10px; border-radius: 10px; }
+.thread-list { display: flex; flex-direction: column; gap: 14px; }
+.thread-header { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.reply, .mini-message { background: #f8fafc; padding: 10px; border-radius: 10px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+.list-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid #e2e8f0; padding: 12px 0; }
+.badge { background: #dbeafe; color: #1e3a8a; border-radius: 999px; padding: 4px 10px; font-size: 12px; }
+@media (max-width: 760px) {
+  .topbar { flex-direction: column; align-items: flex-start; }
+  .list-row { flex-direction: column; align-items: flex-start; }
+}
